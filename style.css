@@ -1,0 +1,76 @@
+*{
+
+    margin: 0px;
+    padding: 0%;
+    box-sizing: border-box;
+}
+
+.listing{
+
+    list-style-type: circle;
+    /* display: flex; */
+    margin:20px ;
+    padding: 10px;
+    font-size: 20px;
+
+    
+}
+
+.table{
+
+    border: 1px solid black;
+    width: 100%;
+    /* margin: 20px; */
+}
+
+.table thead td{
+
+    font-weight: bold;
+    color: black;
+    background-color: gray;
+    border: 1px solid black;
+    empty-cells: hide;
+    text-align: center;
+    
+}
+
+.table tbody td{
+
+    border: 1px black solid;
+    background-color: rgb(164, 164, 164);
+    text-align: center;
+}
+
+.table tr{
+
+    /* background-color: red; */
+}
+
+.table thead td:hover{
+
+    background-color: blue;
+    
+}
+
+.table tbody td:hover{
+
+    background-color: white;
+
+    
+}
+
+.table {
+
+    border-collapse: collapse;
+    
+}
+
+.table td{
+
+    padding: 20px;
+}
+
+.table-parent{
+
+    padding: 30px;
+}
